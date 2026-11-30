@@ -95,7 +95,15 @@ export default function MeetTheTeamPage() {
           {Array.from({ length: 9 }, (_, index) => (
             <article key={index} className="grid min-w-0 gap-5 py-8 text-brand-charcoal sm:py-10 lg:grid-cols-[6rem_minmax(0,1fr)_minmax(0,1.4fr)_7rem] lg:items-start lg:gap-6">
               <div className="relative size-24 overflow-hidden bg-brand-charcoal/5">
-                {index === 3 ? (
+                {index === 0 ? (
+                  <Image
+                    src="/assets/team/Al profile photo.png"
+                    alt="Al Bengco profile portrait"
+                    fill
+                    sizes="96px"
+                    className="object-cover object-top"
+                  />
+                ) : index === 3 ? (
                   <Image
                     src="/assets/team/image.png"
                     alt="Jonnifer C. Mandigma profile portrait"
