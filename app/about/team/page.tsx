@@ -135,6 +135,14 @@ export default function MeetTheTeamPage() {
                     sizes="96px"
                     className="object-cover object-top"
                   />
+                ) : index === 7 ? (
+                  <div className="flex size-full items-center justify-center p-2 text-center">
+                    <span className="text-xs font-semibold text-brand-charcoal/70">No photo</span>
+                  </div>
+                ) : index === 8 ? (
+                  <div className="flex size-full items-center justify-center p-2 text-center">
+                    <span className="text-xs font-semibold text-brand-charcoal/70">No photo</span>
+                  </div>
                 ) : (
                   <div className="flex size-full items-center justify-center p-2 text-center">
                     <span className="text-xs font-semibold text-brand-charcoal/70">Team image pending</span>
