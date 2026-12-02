@@ -199,7 +199,7 @@ export default function MeetTheTeamPage() {
                   <p>With 20+ years in learning and development, Alu leads global programs that connect learning strategy with organizational capability and business outcomes.</p>
                 ) : null}
               </div>
-              {index !== 0 && index !== 3 && index !== 4 && index !== 5 && index !== 6 && (
+              {index !== 0 && index !== 3 && index !== 4 && index !== 5 && index !== 6 && index !== 7 && index !== 8 && (
                   <span className="text-xs font-semibold text-brand-charcoal/60 lg:text-right">Profile pending</span>
                 )}
             </article>
