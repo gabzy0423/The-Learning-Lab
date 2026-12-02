@@ -97,7 +97,7 @@ export default function MeetTheTeamPage() {
               <div className="relative size-24 overflow-hidden bg-brand-charcoal/5">
                 {index === 0 ? (
                   <Image
-                    src="/assets/team/Al profile photo.png"
+                    src="/assets/pages/team/Al profile photo.png"
                     alt="Al Bengco profile portrait"
                     fill
                     sizes="96px"
@@ -175,7 +175,9 @@ export default function MeetTheTeamPage() {
                   <p>With 20+ years in learning and development, Alu leads global programs that connect learning strategy with organizational capability and business outcomes.</p>
                 ) : null}
               </div>
-              <span className="text-xs font-semibold text-brand-charcoal/60 lg:text-right">Profile pending</span>
+              {index !== 0 && (
+                  <span className="text-xs font-semibold text-brand-charcoal/60 lg:text-right">Profile pending</span>
+                )}
             </article>
           ))}
         </div>
