@@ -127,6 +127,14 @@ export default function MeetTheTeamPage() {
                     sizes="96px"
                     className="object-cover object-top"
                   />
+                ) : index === 6 ? (
+                  <Image
+                    src="/assets/pages/team/Alu Profile pic.png"
+                    alt="Ailene L. Urbano profile portrait"
+                    fill
+                    sizes="96px"
+                    className="object-cover object-top"
+                  />
                 ) : (
                   <div className="flex size-full items-center justify-center p-2 text-center">
                     <span className="text-xs font-semibold text-brand-charcoal/70">Team image pending</span>
@@ -191,7 +199,7 @@ export default function MeetTheTeamPage() {
                   <p>With 20+ years in learning and development, Alu leads global programs that connect learning strategy with organizational capability and business outcomes.</p>
                 ) : null}
               </div>
-              {index !== 0 && index !== 4 && index !== 5 && (
+              {index !== 0 && index !== 4 && index !== 5 && index !== 6 && (
                   <span className="text-xs font-semibold text-brand-charcoal/60 lg:text-right">Profile pending</span>
                 )}
             </article>
