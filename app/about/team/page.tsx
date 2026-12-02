@@ -111,6 +111,14 @@ export default function MeetTheTeamPage() {
                     sizes="96px"
                     className="object-cover object-top"
                   />
+                ) : index === 4 ? (
+                  <Image
+                    src="/assets/pages/team/Sheryl.jpeg"
+                    alt="Sheryll Cordero profile portrait"
+                    fill
+                    sizes="96px"
+                    className="object-cover object-top"
+                  />
                 ) : index === 5 ? (
                   <Image
                     src="/assets/pages/team/Vicky profile photo.jpeg"
@@ -183,7 +191,7 @@ export default function MeetTheTeamPage() {
                   <p>With 20+ years in learning and development, Alu leads global programs that connect learning strategy with organizational capability and business outcomes.</p>
                 ) : null}
               </div>
-              {index !== 0 && index !== 5 && (
+              {index !== 0 && index !== 4 && index !== 5 && (
                   <span className="text-xs font-semibold text-brand-charcoal/60 lg:text-right">Profile pending</span>
                 )}
             </article>
