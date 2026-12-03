@@ -137,7 +137,7 @@ export default function MeetTheTeamPage() {
                   />
                 ) : index === 7 ? (
                   <div className="flex size-full items-center justify-center p-2 text-center">
-                    <span className="text-xs font-semibold text-brand-charcoal/70">No photo</span>
+                    <span className="text-xs font-transparent text-brand-charcoal/70"> </span>
                   </div>
                 ) : index === 8 ? (
                   <div className="flex size-full items-center justify-center p-2 text-center">
