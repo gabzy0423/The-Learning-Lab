@@ -9,7 +9,7 @@ const marqueeRows = [
 
 export function LogoMarquee() {
   return (
-    <section className="bg-brand-white py-3" aria-label="Organization logos">
+    <section className="bg-brand-white py-5" aria-label="Our valued partners">
       <style>{`
         @keyframes logo-marquee { to { transform: translateX(-50%); } }
         .logo-marquee-track { animation: logo-marquee 90s linear infinite; }
@@ -21,6 +21,9 @@ export function LogoMarquee() {
         }
       `}</style>
       <div className="mx-auto max-w-[80rem] px-7 sm:px-10 lg:px-0">
+        <p className="mx-auto mb-4 w-fit rounded-full border border-brand-mint-green/40 bg-brand-mint-green/20 px-4 py-1.5 text-center font-heading text-xs font-extrabold uppercase tracking-[0.16em] text-brand-charcoal sm:text-sm">
+          Our Valued <span className="text-brand-mint-green">Partners</span>
+        </p>
         <div className="logo-marquee-viewport overflow-hidden" aria-hidden="true">
           <div className="logo-marquee-track flex w-max">
             {[0, 1].map((copy) => (
