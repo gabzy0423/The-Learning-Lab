@@ -221,6 +221,17 @@ export default async function CategoryPage({
           />
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-brand-charcoal/85 sm:bg-brand-charcoal/80 lg:bg-brand-charcoal/70" />
           <div className="relative z-10 mx-auto max-w-[80rem] px-7 py-20 sm:px-10 sm:py-24 lg:px-0 lg:py-28">
+            <nav aria-label="Breadcrumb" className="mb-10 lg:hidden">
+              <ol className="flex flex-wrap items-center gap-2 text-sm font-bold">
+                <li>
+                  <Link href="/" className="text-brand-white/70 transition-colors hover:text-brand-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-cyan-blue">
+                    Learning Programs
+                  </Link>
+                </li>
+                <li aria-hidden="true" className="text-brand-white/45">/</li>
+                <li aria-current="page" className="text-brand-white">Personal Development</li>
+              </ol>
+            </nav>
             <p className="flex items-center gap-3 text-sm font-bold text-brand-white">
               <span aria-hidden="true" className="h-1 w-8 rounded-full bg-brand-mint-green" />
               Learn . Grow . Achieve
