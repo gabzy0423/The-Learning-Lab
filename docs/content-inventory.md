@@ -44,6 +44,16 @@ Only populate a field when supported by approved source material.
 - Related courses
 - Inquiry CTA
 
+## Approved team profile: Nar Brian Idolor Reyes
+
+- **Status:** Approved by the user on 2026-12-11; implemented on the team page.
+- **Name:** Nar Brian Idolor Reyes
+- **Role:** Customer Success & Digital Solutions Specialist | Project Management | Marketing Lead
+- **Photo:** `/assets/pages/team/nar.jpg`
+- **Placement:** Immediately after Vicky Leguarda and before Ailene L. Urbano (Alu).
+- **Presentation:** Use the existing team profile row and responsive layout. Add one member, bringing the roster to eight named profiles without restoring placeholder rows.
+- **Description:** With nearly two decades of experience in creative services, customer success, and project management, Nar combines creative direction and digital expertise to strengthen The Learning Lab's brand presence and client connections.
+
 ## Open content inputs
 
 - Complete course inventory, especially Managing Relationships.

@@ -92,7 +92,7 @@ export default function MeetTheTeamPage() {
           Meet the people behind the work.
         </h2>
         <div className="mt-10 divide-y divide-brand-charcoal/15 border-y border-brand-charcoal/15">
-          {Array.from({ length: 7 }, (_, index) => (
+          {Array.from({ length: 8 }, (_, index) => (
             <article key={index} className="grid min-w-0 gap-5 py-8 text-brand-charcoal sm:py-10 lg:grid-cols-[6rem_minmax(0,1fr)_minmax(0,1.4fr)_7rem] lg:items-start lg:gap-6">
               <div className="relative size-24 overflow-hidden bg-brand-charcoal/5">
                 {index === 0 ? (
@@ -129,16 +129,20 @@ export default function MeetTheTeamPage() {
                   />
                 ) : index === 6 ? (
                   <Image
+                    src="/assets/pages/team/nar.jpg"
+                    alt="Nar Brian Idolor Reyes profile portrait"
+                    fill
+                    sizes="96px"
+                    className="object-cover object-top"
+                  />
+                ) : index === 7 ? (
+                  <Image
                     src="/assets/pages/team/Alu Profile pic.png"
                     alt="Ailene L. Urbano profile portrait"
                     fill
                     sizes="96px"
                     className="object-cover object-top"
                   />
-                ) : index === 7 ? (
-                  <div className="flex size-full items-center justify-center p-2 text-center">
-                    <span className="text-xs font-transparent text-brand-charcoal/70"> </span>
-                  </div>
                 ) : index === 8 ? (
                   <div className="flex size-full items-center justify-center p-2 text-center">
                     <span className="text-xs font-semibold text-brand-charcoal/70">No photo</span>
@@ -183,6 +187,11 @@ export default function MeetTheTeamPage() {
                   </>
                 ) : index === 6 ? (
                   <>
+                    <h3 className="font-heading text-xl font-extrabold leading-tight tracking-tight">Nar Brian Idolor Reyes</h3>
+                    <p className="mt-2 text-sm font-semibold leading-relaxed text-brand-cyan-blue">Customer Success &amp; Digital Solutions Specialist | Project Management | Marketing Lead</p>
+                  </>
+                ) : index === 7 ? (
+                  <>
                     <h3 className="font-heading text-xl font-extrabold leading-tight tracking-tight">Ailene L. Urbano (Alu)</h3>
                     <p className="mt-2 text-sm font-semibold leading-relaxed text-brand-cyan-blue">Global Learning &amp; Development Leader | Organizational Capability &amp; Transformation Consultant</p>
                   </>
@@ -204,6 +213,8 @@ export default function MeetTheTeamPage() {
                 ) : index === 5 ? (
                   <p>Drawing on experience in corporate training, client relations, and education, Vicky coordinates learning solutions and creates thoughtful experiences for clients and learners.</p>
                 ) : index === 6 ? (
+                  <p>With nearly two decades of experience in creative services, customer success, and project management, Nar combines creative direction and digital expertise to strengthen The Learning Lab&apos;s brand presence and client connections.</p>
+                ) : index === 7 ? (
                   <p>With 20+ years in learning and development, Alu leads global programs that connect learning strategy with organizational capability and business outcomes.</p>
                 ) : null}
               </div>
