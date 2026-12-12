@@ -33,19 +33,19 @@ export default function ContactPage() {
       </section>
       <section aria-labelledby="contact-help" className="mx-auto grid max-w-[80rem] gap-10 px-7 pb-10 pt-16 sm:px-10 lg:grid-cols-2 lg:gap-16 lg:px-0 lg:pb-12 lg:pt-20">
         <div id="contact-details">
-          <h2 id="contact-help" className="max-w-md font-heading text-4xl font-extrabold tracking-tight sm:text-5xl">How can we <span className="text-brand-mint-green">help you today?</span></h2>
+          <h2 id="contact-help" className="max-w-md font-heading text-5xl font-extrabold tracking-tight sm:text-6xl">How can we <span className="block text-brand-mint-green">help you <span className="text-brand-charcoal">today?</span></span></h2>
           <p className="mt-5 max-w-md leading-relaxed text-brand-charcoal/75">Questions about our learning programs or services? Email or call us using the details below.</p>
-          <address className="mt-8 grid gap-5 not-italic">
+          <address className="mt-8 grid w-fit gap-5 not-italic">
             {[
               { label: "Email", value: "info@learninglabph.com", href: "mailto:info@learninglabph.com", Icon: Mail },
               { label: "Phone", value: "+63 919 910 6434", href: "tel:+639199106434", Icon: PhoneIcon },
             ].map(({ label, value, href, Icon }) => (
-              <a key={label} href={href} className="group flex w-fit items-center gap-4 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-cyan-blue">
+              <a key={label} href={href} className="group flex w-full items-center gap-4 rounded-2xl border border-brand-charcoal/10 bg-brand-charcoal/[0.03] p-4 pr-6 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-cyan-blue">
                 <span className="grid size-12 place-items-center rounded-xl bg-brand-mint-green/20"><Icon aria-hidden="true" className="size-6" /></span>
                 <span><span className="block text-sm text-brand-charcoal/70">{label}</span><strong className="group-hover:underline">{value}</strong></span>
               </a>
             ))}
-            <a href="https://www.facebook.com/thelearninglabph" target="_blank" rel="noreferrer" className="group flex w-fit items-center gap-4 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-cyan-blue">
+            <a href="https://www.facebook.com/thelearninglabph" target="_blank" rel="noreferrer" className="group flex w-full items-center gap-4 rounded-2xl border border-brand-charcoal/10 bg-brand-charcoal/[0.03] p-4 pr-6 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-cyan-blue">
               <span className="grid size-12 place-items-center rounded-xl bg-brand-mint-green/20"><Image src="/assets/icons/facebook.svg" alt="" width={24} height={24} aria-hidden="true" className="brightness-0" /></span>
               <span><span className="block text-sm text-brand-charcoal/70">Facebook</span><strong className="group-hover:underline">The Learning Lab</strong></span>
             </a>
