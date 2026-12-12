@@ -6,4 +6,4 @@ The left column will use the heading `How can we help you today?` and the descri
 
 The right column will show First name, Last name, Email, Phone, and Message fields. First name, Last name, Email, and Message are required; Phone is optional. Until a form integration is selected and implemented, disable the fields, omit the Submit button, and show the notice `Form submissions aren't available yet. Please email or call us using the contact details here.`
 
-**Status:** implemented
+**Status:** superseded by ADR-0054

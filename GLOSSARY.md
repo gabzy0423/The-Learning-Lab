@@ -124,9 +124,9 @@ _Avoid_: Background video, unrelated social clip
 A visitor's request for information or a conversation about a course or tailored corporate learning service.
 _Avoid_: Enrollment, application, booking
 
-**Simulated Confirmation**:
-The frontend-only state shown after an inquiry form interaction, without sending or persistently storing the inquiry.
-_Avoid_: Submission receipt, booking confirmation
+**Contact Form Submission**:
+An inquiry a visitor sends through the Contact page with their name, email address, optional phone number, and message.
+_Avoid_: Enrollment, application, booking
 
 **Primary CTA**:
 The main action a visitor is encouraged to take: requesting information about a specific course.

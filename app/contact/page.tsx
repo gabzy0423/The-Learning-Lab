@@ -2,8 +2,7 @@ import Image from "next/image";
 import { PhoneIcon } from "@heroicons/react/24/outline";
 import { Mail } from "lucide-react";
 import { LogoMarquee } from "@/components/home/LogoMarquee";
-
-const fieldStyle = "mt-2 block min-h-11 w-full rounded-lg border border-brand-charcoal/20 bg-white px-3 py-2 disabled:cursor-not-allowed";
+import { ContactForm } from "./ContactForm";
 
 export default function ContactPage() {
   return (
@@ -52,17 +51,10 @@ export default function ContactPage() {
           </address>
         </div>
         <div className="rounded-2xl border border-brand-charcoal/15 bg-brand-charcoal/[0.03] p-6 sm:p-8">
-          <p id="form-status" className="mb-6 border-l-4 border-brand-mint-green pl-4 text-sm leading-relaxed">
-            Form submissions aren&apos;t available yet. Please email or call us using the <a href="#contact-details" className="font-bold underline">contact details here</a>.
+          <p className="mb-6 border-l-4 border-brand-mint-green pl-4 text-sm leading-relaxed">
+            Send us a message using this form. Your inquiry will be sent to info@learninglabph.com.
           </p>
-          <fieldset disabled aria-describedby="form-status" className="grid min-w-0 gap-5 text-sm font-semibold sm:grid-cols-2">
-            <legend className="sr-only">Contact form preview</legend>
-            <label>First name *<input type="text" required className={fieldStyle} /></label>
-            <label>Last name *<input type="text" required className={fieldStyle} /></label>
-            <label className="sm:col-span-2">Email *<input type="email" required className={fieldStyle} /></label>
-            <label className="sm:col-span-2">Phone (optional)<input type="tel" className={fieldStyle} /></label>
-            <label className="sm:col-span-2">Message *<textarea required rows={4} className={fieldStyle} /></label>
-          </fieldset>
+          <ContactForm />
         </div>
       </section>
       <div className="pb-10">
