@@ -104,7 +104,7 @@ export default function MeetTheTeamPage() {
                     sizes="96px"
                     className="object-cover object-top"
                   />
-                ) : index === 1 ? (
+                ) : index === 1 || index === 2 ? (
                   <div className="flex size-full items-center justify-center" aria-hidden="true">
                     <UserRound className="size-12 text-brand-charcoal/50" strokeWidth={1.5} />
                   </div>
@@ -223,7 +223,7 @@ export default function MeetTheTeamPage() {
                   <p>With 20+ years in learning and development, Alu leads global programs that connect learning strategy with organizational capability and business outcomes.</p>
                 ) : null}
               </div>
-              {index !== 0 && index !== 1 && index !== 3 && index !== 4 && index !== 5 && index !== 6 && index !== 7 && index !== 8 && (
+              {index !== 0 && index !== 1 && index !== 2 && index !== 3 && index !== 4 && index !== 5 && index !== 6 && index !== 7 && index !== 8 && (
                   <span className="text-xs font-semibold text-brand-charcoal/60 lg:text-right">Profile pending</span>
                 )}
             </article>
