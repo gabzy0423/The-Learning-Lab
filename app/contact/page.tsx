@@ -65,7 +65,9 @@ export default function ContactPage() {
           </fieldset>
         </div>
       </section>
-      <LogoMarquee showLabel={false} />
+      <div className="pb-10">
+        <LogoMarquee showLabel={false} />
+      </div>
     </main>
   );
 }
