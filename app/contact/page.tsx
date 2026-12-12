@@ -31,7 +31,7 @@ export default function ContactPage() {
       </section>
       <section aria-labelledby="contact-help" className="mx-auto grid max-w-[80rem] gap-10 px-7 py-16 sm:px-10 lg:grid-cols-2 lg:gap-16 lg:px-0 lg:py-20">
         <div id="contact-details">
-          <h2 id="contact-help" className="max-w-md font-heading text-4xl font-extrabold tracking-tight sm:text-5xl">How can we help you today?</h2>
+          <h2 id="contact-help" className="max-w-md font-heading text-4xl font-extrabold tracking-tight sm:text-5xl">How can we <span className="text-brand-mint-green">help you today?</span></h2>
           <p className="mt-5 max-w-md leading-relaxed text-brand-charcoal/75">Questions about our learning programs or services? Email or call us using the details below.</p>
           <address className="mt-8 grid gap-5 not-italic">
             {[

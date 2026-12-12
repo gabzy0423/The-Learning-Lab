@@ -118,7 +118,7 @@ export default function Home() {
               <span aria-hidden="true" className="h-1 w-8 rounded-full bg-brand-mint-green" />
               Signature learning portfolio
             </p>
-            <h2 id="programs-heading" className="mt-4 max-w-4xl text-balance font-heading text-4xl font-extrabold leading-[1.02] tracking-[-0.035em] sm:text-5xl lg:text-6xl">
+            <h2 id="programs-heading" className="mt-4 max-w-4xl text-balance font-heading text-4xl font-extrabold tracking-tight sm:text-5xl">
               Programs built around <span className="text-brand-mint-green">what matters</span> at work.
             </h2>
           </div>
