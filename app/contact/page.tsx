@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { EnvelopeIcon, PhoneIcon } from "@heroicons/react/24/outline";
+import { PhoneIcon } from "@heroicons/react/24/outline";
+import { Mail } from "lucide-react";
 
 const fieldStyle = "mt-2 block min-h-11 w-full rounded-lg border border-brand-charcoal/20 bg-white px-3 py-2 disabled:cursor-not-allowed";
 
@@ -35,7 +36,7 @@ export default function ContactPage() {
           <p className="mt-5 max-w-md leading-relaxed text-brand-charcoal/75">Questions about our learning programs or services? Email or call us using the details below.</p>
           <address className="mt-8 grid gap-5 not-italic">
             {[
-              { label: "Email", value: "info@learninglabph.com", href: "mailto:info@learninglabph.com", Icon: EnvelopeIcon },
+              { label: "Email", value: "info@learninglabph.com", href: "mailto:info@learninglabph.com", Icon: Mail },
               { label: "Phone", value: "+63 919 910 6434", href: "tel:+639199106434", Icon: PhoneIcon },
             ].map(({ label, value, href, Icon }) => (
               <a key={label} href={href} className="group flex w-fit items-center gap-4 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-cyan-blue">
@@ -43,6 +44,10 @@ export default function ContactPage() {
                 <span><span className="block text-sm text-brand-charcoal/70">{label}</span><strong className="group-hover:underline">{value}</strong></span>
               </a>
             ))}
+            <a href="https://www.facebook.com/thelearninglabph" target="_blank" rel="noreferrer" className="group flex w-fit items-center gap-4 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-cyan-blue">
+              <span className="grid size-12 place-items-center rounded-xl bg-brand-mint-green/20"><Image src="/assets/icons/facebook.svg" alt="" width={24} height={24} aria-hidden="true" className="brightness-0" /></span>
+              <span><span className="block text-sm text-brand-charcoal/70">Facebook</span><strong className="group-hover:underline">The Learning Lab</strong></span>
+            </a>
           </address>
         </div>
         <div className="rounded-2xl border border-brand-charcoal/15 bg-brand-charcoal/[0.03] p-6 sm:p-8">
