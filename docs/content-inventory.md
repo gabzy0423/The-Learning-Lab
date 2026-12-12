@@ -17,7 +17,7 @@ Working inventory for the semi-production website prototype. Current-site materi
 | About | Explain organization and learning approach | Needs validation | Approved organization history, methodology wording, brand assets |
 | Programs | Browse five categories and courses | Needs validation | Complete approved course inventory |
 | Solutions | Explain tailored corporate learning | Needs validation | Confirmed service language and process |
-| Contact | Support course-specific and general inquiries | Needs validation | Approved contact details and final form handling |
+| Contact | Support course-specific and general inquiries | Needs validation | Select a form submission integration; verified email and phone are available for direct contact |
 | FAQ | Answer general program and inquiry questions | Needs validation | Approved answers |
 
 ## Program categories
