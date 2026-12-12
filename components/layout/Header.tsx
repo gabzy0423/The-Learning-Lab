@@ -15,6 +15,7 @@ const links = [
 const aboutLinks = [
   { href: "/about", label: "About The Learning Lab" },
   { href: "/about/team", label: "Meet The Team" },
+  { href: "/about/gallery", label: "Gallery" },
 ];
 
 const solutionLinks = [
