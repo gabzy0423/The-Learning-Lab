@@ -10,4 +10,4 @@ Use this banner copy:
 
 This change is limited to the banner and its image. Do not add a contact form as part of this work.
 
-**Status:** accepted; image fade adjustment pending implementation
+**Status:** implemented
