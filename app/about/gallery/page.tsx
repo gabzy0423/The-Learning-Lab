@@ -22,7 +22,7 @@ export default function GalleryPage() {
           About The Learning Lab
         </p>
         <h1 id="gallery-heading" className="mt-4 font-heading text-3xl font-extrabold leading-[1.08] tracking-tight sm:text-4xl lg:text-[clamp(3rem,4.7vw,4rem)]">
-          Moments of <span className="text-brand-mint-green">learning together.</span>
+          Moments of learning, <span className="text-brand-mint-green">growth, and connection.</span>
         </h1>
         <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-brand-white/85">
           A look at our workshops, events, and shared learning moments.
