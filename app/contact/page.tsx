@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { PhoneIcon } from "@heroicons/react/24/outline";
 import { Mail } from "lucide-react";
+import { LogoMarquee } from "@/components/home/LogoMarquee";
 
 const fieldStyle = "mt-2 block min-h-11 w-full rounded-lg border border-brand-charcoal/20 bg-white px-3 py-2 disabled:cursor-not-allowed";
 
@@ -30,7 +31,7 @@ export default function ContactPage() {
           </p>
         </div>
       </section>
-      <section aria-labelledby="contact-help" className="mx-auto grid max-w-[80rem] gap-10 px-7 py-16 sm:px-10 lg:grid-cols-2 lg:gap-16 lg:px-0 lg:py-20">
+      <section aria-labelledby="contact-help" className="mx-auto grid max-w-[80rem] gap-10 px-7 pb-10 pt-16 sm:px-10 lg:grid-cols-2 lg:gap-16 lg:px-0 lg:pb-12 lg:pt-20">
         <div id="contact-details">
           <h2 id="contact-help" className="max-w-md font-heading text-4xl font-extrabold tracking-tight sm:text-5xl">How can we <span className="text-brand-mint-green">help you today?</span></h2>
           <p className="mt-5 max-w-md leading-relaxed text-brand-charcoal/75">Questions about our learning programs or services? Email or call us using the details below.</p>
@@ -64,6 +65,7 @@ export default function ContactPage() {
           </fieldset>
         </div>
       </section>
+      <LogoMarquee showLabel={false} />
     </main>
   );
 }
