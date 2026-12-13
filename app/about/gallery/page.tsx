@@ -17,7 +17,7 @@ export default function GalleryPage() {
           className="pointer-events-none absolute inset-0 -z-20 size-full object-cover opacity-40"
         />
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-brand-charcoal/85 sm:bg-brand-charcoal/80 lg:bg-brand-charcoal/70" />
-        <div className="relative z-10">
+        <div className="about-banner-copy relative z-10">
           <p className="flex items-center justify-center gap-3 text-sm font-bold">
             <span aria-hidden="true" className="h-1 w-8 rounded-full bg-brand-mint-green" />
             About The Learning Lab
