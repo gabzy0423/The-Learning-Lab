@@ -4,6 +4,7 @@ import { AcademicCapIcon, BriefcaseIcon, ChartBarIcon, CheckIcon, UserGroupIcon,
 import { LogoMarquee } from "@/components/home/LogoMarquee";
 import { PortfolioGrid } from "@/components/home/PortfolioGrid";
 import { SolutionsGrid, SolutionsIntro } from "@/components/home/SolutionsReveal";
+import { MethodologyReveal, MethodologyStep } from "@/components/home/MethodologyReveal";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { programs } from "@/content/programs";
 
@@ -232,6 +233,7 @@ export default function Home() {
       </section>
       <section className="bg-brand-charcoal/[0.05]" aria-labelledby="methodology-heading">
         <div className="mx-auto grid max-w-[80rem] items-center gap-12 px-7 py-20 sm:px-10 sm:py-24 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20 lg:px-0">
+          <MethodologyReveal image>
           <div className="overflow-hidden rounded-xl border border-brand-charcoal/15 bg-brand-charcoal shadow-[0_16px_40px_rgba(41,41,41,0.16)]">
             <Image
               src="/assets/hero/learning.png"
@@ -241,7 +243,9 @@ export default function Home() {
               className="aspect-[3/2] w-full object-cover"
             />
           </div>
+          </MethodologyReveal>
           <div>
+            <MethodologyReveal>
             <p className="flex items-center gap-3 text-sm font-bold text-brand-charcoal">
               <span aria-hidden="true" className="h-1 w-8 rounded-full bg-brand-mint-green" />
               A practical path forward
@@ -252,14 +256,15 @@ export default function Home() {
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-brand-charcoal/70">
               A practical approach to turning learning into everyday progress.
             </p>
+            </MethodologyReveal>
             <div className="mt-8 border-t border-brand-charcoal/15 pt-6">
               <ol className="space-y-5">
                 {[
                   ["Understand the need", "Start with the people, context, and priorities that shape the learning experience."],
                   ["Build practical capability", "Focus on relevant knowledge, skills, and conversations people can use at work."],
                   ["Apply learning at work", "Create space to connect new learning with everyday decisions, collaboration, and impact."],
-                ].map(([title, description]) => (
-                  <li key={title} className="flex gap-3">
+                ].map(([title, description], index) => (
+                  <MethodologyStep key={title} index={index}>
                     <span className="mt-1 inline-flex size-5 shrink-0 items-center justify-center rounded-full bg-brand-cyan-blue/15 text-brand-cyan-blue">
                       <svg aria-hidden="true" viewBox="0 0 24 24" className="size-3.5" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                         <path d="m5 12 4 4L19 6" />
@@ -269,7 +274,7 @@ export default function Home() {
                       <h3 className="font-heading text-lg font-bold">{title}</h3>
                       <p className="mt-1 text-sm leading-relaxed text-brand-charcoal/70">{description}</p>
                     </div>
-                  </li>
+                  </MethodologyStep>
                 ))}
               </ol>
             </div>
