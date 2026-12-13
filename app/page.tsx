@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { AcademicCapIcon, BriefcaseIcon, ChartBarIcon, CheckIcon, UserGroupIcon, UserIcon } from "@heroicons/react/24/outline";
 import { LogoMarquee } from "@/components/home/LogoMarquee";
+import { PortfolioGrid } from "@/components/home/PortfolioGrid";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { programs } from "@/content/programs";
 
@@ -126,7 +127,7 @@ export default function Home() {
             Focused learning experiences that help people grow, collaborate better, and create greater impact.
           </p>
         </div>
-        <div className="mt-10 grid items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-6">
+        <PortfolioGrid>
           {programs.map((program, index) => (
             <Link
               key={program.slug}
@@ -172,7 +173,7 @@ export default function Home() {
               <span aria-hidden="true" className="text-base leading-none">→</span>
             </span>
           </Link>
-        </div>
+        </PortfolioGrid>
         </div>
       </section>
       <section className="bg-brand-charcoal/[0.03]" aria-labelledby="services-heading">
