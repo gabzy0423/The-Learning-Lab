@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getProgram, programs } from "@/content/programs";
+import { CourseCardGrid } from "@/components/programs/CourseCardGrid";
 
 export const instant = false;
 
@@ -257,7 +258,7 @@ export default async function CategoryPage({
                 Explore practical learning experiences designed to build confidence, strengthen everyday capability, and support positive progress at work.
               </p>
             </div>
-            <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <CourseCardGrid>
               {personalDevelopmentCards.map((card, index) => (
                 <article
                   key={card.image}
@@ -284,7 +285,7 @@ export default async function CategoryPage({
                   </span>
                 </article>
               ))}
-            </div>
+            </CourseCardGrid>
           </div>
         </section>
 
