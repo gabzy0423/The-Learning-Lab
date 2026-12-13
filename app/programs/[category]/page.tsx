@@ -572,6 +572,7 @@ export default async function CategoryPage({
                 <li aria-current="page" className="text-brand-white">Leadership &amp; Management</li>
               </ol>
             </nav>
+            <div className="about-banner-copy">
             <p className="flex items-center gap-3 text-sm font-bold text-brand-white">
               <span aria-hidden="true" className="h-1 w-8 rounded-full bg-brand-mint-green" />
               Lead . Align . Grow
@@ -582,6 +583,7 @@ export default async function CategoryPage({
             <p className="mt-6 max-w-3xl text-base leading-relaxed text-brand-white/85">
               Build the confidence, awareness, and practical leadership habits needed to guide people and move work forward.
             </p>
+            </div>
           </div>
         </section>
 
@@ -595,7 +597,7 @@ export default async function CategoryPage({
                 Explore practical learning experiences designed to strengthen leadership, people management, and confident decision-making at work.
               </p>
             </div>
-            <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <CourseCardGrid>
               {leadershipManagementCards.map((card, index) => (
                 <article
                   key={card.title}
@@ -622,7 +624,7 @@ export default async function CategoryPage({
                   </span>
                 </article>
               ))}
-            </div>
+            </CourseCardGrid>
           </div>
         </section>
         <section aria-labelledby="leadership-management-cta-heading">
