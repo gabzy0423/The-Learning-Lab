@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Card, CardContent } from "@/components/ui/card";
 import { WhoWeAreReveal } from "@/components/about/WhoWeAreReveal";
+import { MethodCards } from "@/components/about/MethodCards";
 
 export default function AboutPage() {
   return (
@@ -177,7 +178,7 @@ export default function AboutPage() {
       </section>
 
       <section className="relative isolate mt-20 border-t border-brand-charcoal/10 pt-12 pb-16 before:absolute before:inset-y-0 before:left-1/2 before:-z-10 before:w-screen before:-translate-x-1/2 before:bg-brand-charcoal/[0.03] lg:mt-28 lg:pt-16 lg:pb-20" aria-labelledby="learning-method-heading">
-        <div className="grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+        <WhoWeAreReveal className="grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
           <div>
             <p className="flex items-center gap-3 text-sm font-bold text-brand-charcoal">
               <span aria-hidden="true" className="h-1 w-8 rounded-full bg-brand-mint-green" />
@@ -190,9 +191,9 @@ export default function AboutPage() {
           <p className="max-w-xl text-base leading-relaxed text-brand-charcoal/70">
             Based on four core elements, The Learning Lab method combines the latest in cognitive learning science with proven teaching techniques.
           </p>
-        </div>
+        </WhoWeAreReveal>
 
-        <div className="mt-10 grid gap-5 md:grid-cols-2">
+        <MethodCards>
           <Card className="rounded-2xl border-brand-mint-green/40 bg-brand-mint-green/10 py-0">
             <CardContent className="p-7 sm:p-8">
               <p className="text-sm font-extrabold text-brand-cyan-blue">01</p>
@@ -229,7 +230,7 @@ export default function AboutPage() {
               </p>
             </CardContent>
           </Card>
-        </div>
+        </MethodCards>
       </section>
 
       <section className="mt-20 lg:mt-28" aria-labelledby="about-contact-cta-heading">
