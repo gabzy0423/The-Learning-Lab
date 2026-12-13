@@ -3,6 +3,7 @@ import Link from "next/link";
 import { AcademicCapIcon, BriefcaseIcon, ChartBarIcon, CheckIcon, UserGroupIcon, UserIcon } from "@heroicons/react/24/outline";
 import { LogoMarquee } from "@/components/home/LogoMarquee";
 import { PortfolioGrid } from "@/components/home/PortfolioGrid";
+import { SolutionsGrid, SolutionsIntro } from "@/components/home/SolutionsReveal";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { programs } from "@/content/programs";
 
@@ -178,7 +179,7 @@ export default function Home() {
       </section>
       <section className="bg-brand-charcoal/[0.03]" aria-labelledby="services-heading">
         <div className="mx-auto max-w-[80rem] px-7 py-20 sm:px-10 sm:py-24 lg:px-0">
-          <div className="grid items-start gap-6 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
+          <SolutionsIntro>
             <div>
               <p className="flex items-center gap-3 text-sm font-bold text-brand-charcoal">
                 <span aria-hidden="true" className="h-1 w-8 rounded-full bg-brand-mint-green" />
@@ -191,8 +192,8 @@ export default function Home() {
             <p className="max-w-2xl text-base leading-relaxed text-brand-charcoal/70 lg:pb-1">
               Start with learning programs to build people capability. Explore Digital Solutions when your organization is ready to support that progress with practical systems.
             </p>
-          </div>
-          <div className="mt-12 grid gap-5 lg:grid-cols-3">
+          </SolutionsIntro>
+          <SolutionsGrid>
             {serviceCards.map(({ title, description, href, Icon, checks }, index) => (
               <Link
                 key={href}
@@ -226,7 +227,7 @@ export default function Home() {
                 </span>
               </Link>
             ))}
-          </div>
+          </SolutionsGrid>
         </div>
       </section>
       <section className="bg-brand-charcoal/[0.05]" aria-labelledby="methodology-heading">
