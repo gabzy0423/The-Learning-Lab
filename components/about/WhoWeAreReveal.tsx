@@ -11,16 +11,17 @@ export function WhoWeAreReveal({
 }: {
   children: ReactNode;
   className?: string;
-  variant?: "heading" | "image" | "slide-up";
+  variant?: "heading" | "image" | "slide-up" | "slide-right";
 }) {
   const prefersReducedMotion = useReducedMotion();
+  const horizontal = variant === "heading" || variant === "slide-right";
 
   return (
     <motion.div
-      className={cn(className, variant === "heading" && "[--reveal-x:0px] [--reveal-y:16px] lg:[--reveal-x:-24px] lg:[--reveal-y:0px]")}
+      className={cn(className, horizontal && "[--reveal-x:0px] [--reveal-y:16px] lg:[--reveal-y:0px]", variant === "heading" && "lg:[--reveal-x:-24px]", variant === "slide-right" && "lg:[--reveal-x:24px]")}
       initial={prefersReducedMotion ? false : {
-        x: variant === "heading" ? "var(--reveal-x)" : 0,
-        y: variant === "heading" ? "var(--reveal-y)" : variant === "image" ? 0 : 16,
+        x: horizontal ? "var(--reveal-x)" : 0,
+        y: horizontal ? "var(--reveal-y)" : variant === "image" ? 0 : 16,
         scale: variant === "image" ? 0.97 : 1,
       }}
       whileInView={{ x: 0, y: 0, scale: 1 }}
