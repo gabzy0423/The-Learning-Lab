@@ -145,7 +145,7 @@ A standalone About-area page reserved for the organization’s team introduction
 _Avoid_: Verified staff directory, invented biography, hiring page
 
 **Gallery Page**:
-A standalone About-area page presenting approved photos of actual workshops, events, and learning moments.
+A standalone About-area page presenting approved photos of actual workshops, events, and learning moments in a responsive tilted grid; it shows a coming-soon message until those photos are available.
 _Avoid_: Stock-photo showcase, invented event portfolio
 
 **Gallery Banner**:
