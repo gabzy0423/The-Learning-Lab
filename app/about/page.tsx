@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Card, CardContent } from "@/components/ui/card";
+import { WhoWeAreReveal } from "@/components/about/WhoWeAreReveal";
 
 export default function AboutPage() {
   return (
@@ -32,7 +33,7 @@ export default function AboutPage() {
 
       <section className="relative isolate mt-20 border-t border-brand-charcoal/10 pt-12 pb-16 before:absolute before:inset-y-0 before:left-1/2 before:-z-10 before:w-screen before:-translate-x-1/2 before:bg-brand-charcoal/[0.03] lg:mt-28 lg:pt-16 lg:pb-20" aria-labelledby="learner-centered-heading">
         <div className="grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-x-16 lg:gap-y-10">
-          <div className="lg:col-start-1 lg:row-start-1">
+          <WhoWeAreReveal variant="heading" className="lg:col-start-1 lg:row-start-1">
             <p className="flex items-center gap-3 text-sm font-bold text-brand-charcoal">
               <span aria-hidden="true" className="h-1 w-8 rounded-full bg-brand-mint-green" />
               Who we are
@@ -40,16 +41,16 @@ export default function AboutPage() {
             <h2 id="learner-centered-heading" className="mt-4 max-w-2xl font-heading text-3xl font-extrabold leading-[1.08] tracking-tight sm:text-4xl lg:text-5xl">
               The Learning Lab sets a new standard for <span className="text-brand-mint-green">learner-centered education.</span>
             </h2>
-          </div>
-          <div className="space-y-5 text-base leading-relaxed text-brand-charcoal/70 lg:col-start-2 lg:row-start-1">
+          </WhoWeAreReveal>
+          <WhoWeAreReveal className="space-y-5 text-base leading-relaxed text-brand-charcoal/70 lg:col-start-2 lg:row-start-1">
             <p>
               To create world-class learning experiences, we commit to understanding you—the modern learner: how you think and retain information, how you absorb and engage with new knowledge, and what helps you commit to lasting change.
             </p>
             <p>
               That perspective shapes how we design every experience: practical, engaging, and connected to the way people learn and work today.
             </p>
-          </div>
-          <div className="overflow-hidden rounded-2xl border border-brand-charcoal/10 bg-brand-charcoal/[0.03] lg:col-start-1 lg:row-start-2">
+          </WhoWeAreReveal>
+          <WhoWeAreReveal variant="image" className="overflow-hidden rounded-2xl border border-brand-charcoal/10 bg-brand-charcoal/[0.03] lg:col-start-1 lg:row-start-2">
             <Image
               src="/assets/pages/about/whoweare.png"
               alt="The Learning Lab team member working in a learning environment"
@@ -57,8 +58,8 @@ export default function AboutPage() {
               height={503}
               className="h-auto w-full object-contain"
             />
-          </div>
-          <div className="h-full space-y-5 text-base leading-relaxed text-brand-charcoal/70 lg:col-start-2 lg:row-start-2">
+          </WhoWeAreReveal>
+          <WhoWeAreReveal className="h-full space-y-5 text-base leading-relaxed text-brand-charcoal/70 lg:col-start-2 lg:row-start-2">
             <p className="text-sm font-bold text-brand-cyan-blue">How we design learning</p>
             <Accordion className="border-t border-brand-charcoal/10 pt-2">
               <AccordionItem value="think-and-retain" className="border-brand-charcoal/10 py-2">
@@ -107,7 +108,7 @@ export default function AboutPage() {
                 </AccordionContent>
               </AccordionItem>
             </Accordion>
-          </div>
+          </WhoWeAreReveal>
         </div>
       </section>
 
