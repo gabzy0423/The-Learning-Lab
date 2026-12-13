@@ -38,6 +38,8 @@ export async function POST(request: Request) {
 
   const firstName = textField(fields.firstName, 80);
   const lastName = textField(fields.lastName, 80);
+  const companyValue = fields.companyName ?? "";
+  const companyName = typeof companyValue === "string" ? companyValue.trim() : null;
   const email = textField(fields.email, 254);
   const message = textField(fields.message, 5000);
   const phoneValue = fields.phone ?? "";
@@ -46,6 +48,8 @@ export async function POST(request: Request) {
   if (
     !firstName ||
     !lastName ||
+    companyName === null ||
+    companyName.length > 160 ||
     !email ||
     !emailPattern.test(email) ||
     !message ||
@@ -83,6 +87,7 @@ export async function POST(request: Request) {
       subject: "New contact form inquiry",
       text: [
         `Name: ${firstName} ${lastName}`,
+        `Company: ${companyName || "Not provided"}`,
         `Email: ${email}`,
         `Phone: ${phone || "Not provided"}`,
         "",

@@ -38,6 +38,7 @@ export function ContactForm() {
         <legend className="sr-only">Contact form</legend>
         <label>First name *<input type="text" name="firstName" autoComplete="given-name" maxLength={80} required className={fieldStyle} /></label>
         <label>Last name *<input type="text" name="lastName" autoComplete="family-name" maxLength={80} required className={fieldStyle} /></label>
+        <label className="sm:col-span-2">Company name (optional)<input type="text" name="companyName" autoComplete="organization" maxLength={160} className={fieldStyle} /></label>
         <label className="sm:col-span-2">Email *<input type="email" name="email" autoComplete="email" maxLength={254} required className={fieldStyle} /></label>
         <label className="sm:col-span-2">Phone (optional)<input type="tel" name="phone" autoComplete="tel" maxLength={40} className={fieldStyle} /></label>
         <label className="sm:col-span-2">Message *<textarea name="message" rows={4} maxLength={5000} required className={fieldStyle} /></label>

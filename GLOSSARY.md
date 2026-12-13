@@ -125,7 +125,7 @@ A visitor's request for information or a conversation about a course or tailored
 _Avoid_: Enrollment, application, booking
 
 **Contact Form Submission**:
-An inquiry a visitor sends through the Contact page with their name, email address, optional phone number, and message.
+An inquiry a visitor sends through the Contact page with their name, email address, optional company name and phone number, and message.
 _Avoid_: Enrollment, application, booking
 
 **Primary CTA**:
