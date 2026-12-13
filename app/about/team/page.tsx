@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { UserRound } from "lucide-react";
+import { WhoWeAreReveal } from "@/components/about/WhoWeAreReveal";
 
 export default function MeetTheTeamPage() {
   return (
@@ -31,7 +32,7 @@ export default function MeetTheTeamPage() {
 
       <section className="relative isolate mt-16 border-t border-brand-charcoal/10 pt-12 pb-16 before:absolute before:inset-y-0 before:left-1/2 before:-z-10 before:w-screen before:-translate-x-1/2 before:bg-brand-charcoal/[0.03] lg:mt-20 lg:pt-16 lg:pb-20" aria-labelledby="foundation-heading">
         <div className="grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-x-16 lg:gap-y-10">
-          <div>
+          <WhoWeAreReveal variant="heading">
             <p className="flex items-center gap-3 text-sm font-bold text-brand-charcoal">
               <span aria-hidden="true" className="h-1 w-8 rounded-full bg-brand-mint-green" />
               Foundation
@@ -42,7 +43,8 @@ export default function MeetTheTeamPage() {
             <p className="mt-5 max-w-xl text-base leading-relaxed text-brand-charcoal/70">
               The principles that shape how we learn, collaborate, and create progress together.
             </p>
-          </div>
+          </WhoWeAreReveal>
+          <WhoWeAreReveal variant="slide-right" delay={0.12}>
           <Accordion className="border-t border-brand-charcoal/10 pt-2">
             <AccordionItem value="human-centered" className="border-brand-charcoal/10 py-2">
               <AccordionTrigger className="font-heading font-bold text-brand-charcoal hover:no-underline">
@@ -81,6 +83,7 @@ export default function MeetTheTeamPage() {
               </AccordionContent>
             </AccordionItem>
           </Accordion>
+          </WhoWeAreReveal>
         </div>
       </section>
 

@@ -8,10 +8,12 @@ export function WhoWeAreReveal({
   children,
   className,
   variant = "slide-up",
+  delay = 0,
 }: {
   children: ReactNode;
   className?: string;
   variant?: "heading" | "image" | "slide-up" | "slide-right";
+  delay?: number;
 }) {
   const prefersReducedMotion = useReducedMotion();
   const horizontal = variant === "heading" || variant === "slide-right";
@@ -26,7 +28,7 @@ export function WhoWeAreReveal({
       }}
       whileInView={{ x: 0, y: 0, scale: 1 }}
       viewport={{ once: true, amount: 0.15 }}
-      transition={{ duration: prefersReducedMotion ? 0 : 0.55, ease: "easeOut" }}
+      transition={{ duration: prefersReducedMotion ? 0 : 0.55, delay: prefersReducedMotion ? 0 : delay, ease: "easeOut" }}
     >
       {children}
     </motion.div>
