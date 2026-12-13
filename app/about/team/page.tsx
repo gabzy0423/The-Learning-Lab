@@ -2,6 +2,7 @@ import Image from "next/image";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { UserRound } from "lucide-react";
 import { WhoWeAreReveal } from "@/components/about/WhoWeAreReveal";
+import { TeamProfileReveal } from "@/components/about/TeamProfileReveal";
 
 export default function MeetTheTeamPage() {
   return (
@@ -97,7 +98,7 @@ export default function MeetTheTeamPage() {
         </h2>
         <div className="mt-10 divide-y divide-brand-charcoal/15 border-y border-brand-charcoal/15">
           {Array.from({ length: 8 }, (_, index) => (
-            <article key={index} className="grid min-w-0 gap-5 py-8 text-brand-charcoal sm:py-10 lg:grid-cols-[6rem_minmax(0,1fr)_minmax(0,1.4fr)_7rem] lg:items-start lg:gap-6">
+            <TeamProfileReveal key={index} index={index}>
               <div className="relative size-24 overflow-hidden bg-brand-charcoal/5">
                 {index === 0 ? (
                   <Image
@@ -229,7 +230,7 @@ export default function MeetTheTeamPage() {
               {index !== 0 && index !== 1 && index !== 2 && index !== 3 && index !== 4 && index !== 5 && index !== 6 && index !== 7 && index !== 8 && (
                   <span className="text-xs font-semibold text-brand-charcoal/60 lg:text-right">Profile pending</span>
                 )}
-            </article>
+            </TeamProfileReveal>
           ))}
         </div>
       </section>
