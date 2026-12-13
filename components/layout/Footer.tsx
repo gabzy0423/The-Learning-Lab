@@ -72,7 +72,7 @@ export function Footer() {
       </div>
       <div className="border-t border-brand-white/15">
         <div className="mx-auto max-w-[80rem] px-7 py-5 text-xs text-brand-white/55 sm:px-10 lg:px-0">
-          © The Learning Lab. All rights reserved.
+          © 2026 The Learning Lab. All rights reserved.
         </div>
       </div>
     </footer>
