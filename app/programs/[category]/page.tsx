@@ -232,6 +232,7 @@ export default async function CategoryPage({
                 <li aria-current="page" className="text-brand-white">Personal Development</li>
               </ol>
             </nav>
+            <div className="about-banner-copy">
             <p className="flex items-center gap-3 text-sm font-bold text-brand-white">
               <span aria-hidden="true" className="h-1 w-8 rounded-full bg-brand-mint-green" />
               Learn . Grow . Achieve
@@ -242,6 +243,7 @@ export default async function CategoryPage({
             <p className="mt-6 max-w-3xl text-base leading-relaxed text-brand-white/85">
               Build new skills, unlock your potential, and take the next step toward a more fulfilling future with practical learning for work and life.
             </p>
+            </div>
           </div>
         </section>
 
