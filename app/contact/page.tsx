@@ -17,7 +17,7 @@ export default function ContactPage() {
           className="pointer-events-none absolute inset-0 -z-20 size-full object-cover opacity-40"
         />
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-brand-charcoal/85 sm:bg-brand-charcoal/80 lg:bg-brand-charcoal/70" />
-        <div className="relative z-10 mx-auto max-w-[80rem] px-7 py-20 sm:px-10 sm:py-24 lg:px-0 lg:py-28">
+        <div className="about-banner-copy relative z-10 mx-auto max-w-[80rem] px-7 py-20 sm:px-10 sm:py-24 lg:px-0 lg:py-28">
           <p className="flex items-center gap-3 text-sm font-bold text-brand-white">
             <span aria-hidden="true" className="h-1 w-8 rounded-full bg-brand-mint-green" />
             Let&apos;s Connect
