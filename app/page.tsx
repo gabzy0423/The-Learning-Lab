@@ -404,6 +404,7 @@ export default function Home() {
       </section>
       <section className="border-b border-brand-charcoal/10 bg-brand-white text-brand-charcoal" aria-labelledby="contact-cta-heading">
         <div className="mx-auto max-w-[80rem] px-7 py-14 sm:px-10 sm:py-16 lg:px-0">
+          <MethodologyReveal>
           <div className="relative isolate grid min-h-[25rem] overflow-hidden rounded-3xl bg-brand-charcoal p-8 text-brand-white shadow-[0_16px_40px_rgba(41,41,41,0.16)] sm:p-10 lg:grid-cols-[1.2fr_0.8fr] lg:p-12">
             <div className="relative z-10 max-w-2xl">
               <p className="flex items-center gap-3 text-sm font-bold text-brand-white">
@@ -451,6 +452,7 @@ export default function Home() {
               />
             </div>
           </div>
+          </MethodologyReveal>
         </div>
       </section>
     </main>
