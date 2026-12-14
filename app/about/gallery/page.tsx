@@ -26,7 +26,7 @@ export default function GalleryPage() {
             Moments of learning, <span className="text-brand-mint-green">growth, and connection.</span>
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-brand-white/85">
-            Explore moments of learning and collaboration. Photos from actual Learning Lab experiences will be added when available.
+            Explore moments of learning and collaboration from The Learning Lab.
           </p>
         </div>
       </section>
