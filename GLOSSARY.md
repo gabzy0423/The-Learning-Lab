@@ -145,7 +145,7 @@ A standalone About-area page reserved for the organization’s team introduction
 _Avoid_: Verified staff directory, invented biography, hiring page
 
 **Gallery Page**:
-A standalone About-area page presenting learning and collaboration photos in a responsive gallery; any stock imagery is clearly identified as illustrative, while actual Learning Lab events are represented only by approved organization photos.
+A standalone About-area page presenting learning and collaboration photos and videos; any stock imagery is clearly identified as illustrative, while actual Learning Lab experiences are represented only by approved organization media.
 _Avoid_: Unlabeled stock photos presented as Learning Lab events, invented event portfolio
 
 **Gallery Banner**:
