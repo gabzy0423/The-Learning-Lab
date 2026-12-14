@@ -23,6 +23,9 @@
 # misc
 .DS_Store
 *.pem
+# Local source reels; publish the optimized MP4 copies.
+/public/assets/mp4/REEL - Coaching and mentoring highlights.mov
+/public/assets/mp4/REEL - Group Activities.mp4
 /.impeccable/config.local.json
 
 # debug
