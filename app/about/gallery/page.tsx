@@ -4,6 +4,7 @@ import GalleryMasonry from "./GalleryMasonry";
 const galleryReels = [
   { title: "Coaching & Mentoring Highlights", file: "coaching-mentoring-highlights", width: 720, height: 960 },
   { title: "Group Activities", file: "group-activities", width: 720, height: 1280 },
+  { title: "Actions over Words", file: "actions-over-words", width: 720, height: 1280 },
 ];
 
 export default function GalleryPage() {
@@ -38,14 +39,14 @@ export default function GalleryPage() {
 
       <GalleryMasonry />
 
-      <section className="mt-12 sm:mt-16" aria-labelledby="gallery-videos-heading">
+      <section className="mt-10 sm:mt-12" aria-labelledby="gallery-videos-heading">
         <h2 id="gallery-videos-heading" className="font-heading text-4xl font-extrabold tracking-tight text-brand-charcoal sm:text-5xl">
           Learning <span className="text-brand-mint-green">in motion</span>
         </h2>
-        <div className="mt-8 grid max-w-3xl items-start gap-6 sm:grid-cols-2">
+        <div className="mt-5 grid max-w-4xl items-start gap-4 md:grid-cols-3">
           {galleryReels.map(({ title, file, width, height }) => (
             <figure key={file} className="overflow-hidden rounded-2xl border border-brand-charcoal/10 bg-white shadow-sm">
-              <figcaption id={`${file}-title`} className="px-5 py-4 font-heading text-lg font-bold text-brand-charcoal">
+              <figcaption id={`${file}-title`} className="px-4 py-3 font-heading text-base font-bold text-brand-charcoal">
                 {title}
               </figcaption>
               <video
