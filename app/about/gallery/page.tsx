@@ -2,9 +2,9 @@ import Image from "next/image";
 import GalleryMasonry from "./GalleryMasonry";
 
 const galleryReels = [
-  { title: "Coaching & Mentoring Highlights", file: "coaching-mentoring-highlights", width: 720, height: 960 },
-  { title: "Group Activities", file: "group-activities", width: 720, height: 1280 },
-  { title: "Actions over Words", file: "actions-over-words", width: 720, height: 1280 },
+  { title: "Coaching & Mentoring Highlights", file: "coaching-mentoring-highlights" },
+  { title: "Group Activities", file: "group-activities" },
+  { title: "Actions over Words", file: "actions-over-words" },
 ];
 
 export default function GalleryPage() {
@@ -43,17 +43,15 @@ export default function GalleryPage() {
         <h2 id="gallery-videos-heading" className="font-heading text-4xl font-extrabold tracking-tight text-brand-charcoal sm:text-5xl">
           Learning <span className="text-brand-mint-green">in motion</span>
         </h2>
-        <div className="mt-5 grid items-start gap-4 md:grid-cols-3">
-          {galleryReels.map(({ title, file, width, height }) => (
-            <figure key={file} className="overflow-hidden rounded-2xl border border-brand-charcoal/10 bg-white shadow-sm">
-              <figcaption id={`${file}-title`} className="px-4 py-3 font-heading text-base font-bold text-brand-charcoal">
+        <div className="mt-5 grid gap-4 md:grid-cols-3">
+          {galleryReels.map(({ title, file }) => (
+            <figure key={file} className="flex flex-col overflow-hidden rounded-2xl border border-brand-charcoal/10 bg-white shadow-sm">
+              <figcaption id={`${file}-title`} className="flex flex-1 items-center px-4 py-3 font-heading text-base font-bold text-brand-charcoal">
                 {title}
               </figcaption>
               <video
                 aria-labelledby={`${file}-title`}
-                className="block h-auto w-full bg-brand-charcoal"
-                width={width}
-                height={height}
+                className="block aspect-[9/16] w-full bg-brand-charcoal object-contain"
                 poster={`/assets/pages/gallery/${file}.jpg`}
                 controls
                 playsInline
