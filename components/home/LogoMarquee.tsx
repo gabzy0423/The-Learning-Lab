@@ -5,6 +5,7 @@ const marqueeRows = [
   { src: "/assets/marquees/2.png", width: 1220, height: 97 },
   { src: "/assets/marquees/image.png", width: 1230, height: 85 },
   { src: "/assets/marquees/4.png", width: 1266, height: 103 },
+  { src: "/assets/marquees/bsp.jpg", width: 736, height: 719 },
 ];
 
 export function LogoMarquee({ showLabel = true }: { showLabel?: boolean }) {
@@ -39,7 +40,9 @@ export function LogoMarquee({ showLabel = true }: { showLabel?: boolean }) {
                     width={row.width}
                     height={row.height}
                     sizes="100vw"
-                    className="h-auto w-[140vw] shrink-0 object-contain sm:w-[min(80rem,calc(100vw-3.5rem))]"
+                    className={row.src.endsWith("bsp.jpg")
+                      ? "h-28 w-28 shrink-0 rounded-lg bg-white object-contain p-2 sm:h-32 sm:w-32"
+                      : "h-auto w-[140vw] shrink-0 object-contain sm:w-[min(80rem,calc(100vw-3.5rem))]"}
                   />
                 ))}
               </div>
