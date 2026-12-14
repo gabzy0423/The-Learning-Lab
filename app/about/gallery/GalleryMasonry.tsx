@@ -23,7 +23,7 @@ export default function GalleryMasonry() {
           <span aria-hidden="true" className="h-1 w-8 rounded-full bg-brand-mint-green" />
           Learning moments
         </p>
-        <h2 id="gallery-photos-heading" className="mt-4 font-heading text-2xl font-extrabold tracking-tight text-brand-charcoal sm:text-3xl">
+        <h2 id="gallery-photos-heading" className="mt-4 font-heading text-4xl font-extrabold tracking-tight text-brand-charcoal sm:text-5xl">
           Learning in action
         </h2>
       </div>
