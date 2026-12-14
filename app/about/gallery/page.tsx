@@ -43,7 +43,7 @@ export default function GalleryPage() {
         <h2 id="gallery-videos-heading" className="font-heading text-4xl font-extrabold tracking-tight text-brand-charcoal sm:text-5xl">
           Learning <span className="text-brand-mint-green">in motion</span>
         </h2>
-        <div className="mt-5 grid max-w-4xl items-start gap-4 md:grid-cols-3">
+        <div className="mt-5 grid items-start gap-4 md:grid-cols-3">
           {galleryReels.map(({ title, file, width, height }) => (
             <figure key={file} className="overflow-hidden rounded-2xl border border-brand-charcoal/10 bg-white shadow-sm">
               <figcaption id={`${file}-title`} className="px-4 py-3 font-heading text-base font-bold text-brand-charcoal">
