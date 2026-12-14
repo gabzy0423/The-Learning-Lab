@@ -21,11 +21,14 @@ export default function GalleryMasonry() {
       <div className="mb-8">
         <p className="flex items-center gap-3 text-sm font-bold text-brand-charcoal">
           <span aria-hidden="true" className="h-1 w-8 rounded-full bg-brand-mint-green" />
-          Learning moments
+          Gallery highlights
         </p>
         <h2 id="gallery-photos-heading" className="mt-4 font-heading text-4xl font-extrabold tracking-tight text-brand-charcoal sm:text-5xl">
-          Learning in action
+          Learning <span className="text-brand-mint-green">in action</span>
         </h2>
+        <p className="mt-3 max-w-2xl text-base leading-relaxed text-brand-charcoal/70">
+          A look at our workshops, events, and shared learning experiences.
+        </p>
       </div>
       <MasonryGrid
         items={galleryItems}
